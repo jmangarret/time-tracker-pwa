@@ -39,7 +39,7 @@ Asegúrate de que tu código esté actualizado en tu repositorio de GitHub (como
 3.  Importa tu repositorio `time-tracker-pwa`.
 4.  **Configuración de Build**:
     *   Framework Preset: Next.js (Detectado automáticamente).
-    *   Build Command: `npx prisma generate && next build` (Vercel suele hacerlo solo, pero asegurar `prisma generate` es clave).
+    *   Build Command: `npm run build` (el script genera el cliente de Prisma antes de compilar).
 5.  **Variables de Entorno (Environment Variables)**:
     Agrega las siguientes:
     *   `DATABASE_URL`: Pega la URL de Neon/Supabase del Paso 1.
